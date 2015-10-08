@@ -7,7 +7,7 @@ Getting your IDE ready for development of our project is quick and easy.
 3. Download a git client of your choice. If unsure. it is recommended to use <https://desktop.github.com/> for windows and mac
 
 ## Cloning the Repository
-Go to the main page and click **Clone Repository in the right sidebar**. If you use GitHub Desktop, it will automatically open the application and ask you for the location you would like to store the project files.
+Go to the [repository page](https://github.com/Lorenzsj/manic) and click **Clone Repository in the right sidebar**. If you use GitHub Desktop, it will automatically open the application and ask you for the location you would like to store the project files.
 
 ## Importing the Project
 Open Eclipse, click **File -> Import...**
