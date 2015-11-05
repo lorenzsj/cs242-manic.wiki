@@ -4,7 +4,7 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 ## Icon Key
 **Bolded** assignments indicate the tasks currently being worked on.
 
-![high](https://i.imgur.com/1Zhz7ie.png) **- high priority**
+![high](http://i.imgur.com/KmBkNMi.png) **- high priority**
 
 ![medium](https://i.imgur.com/mQ6AFCs.png) **- medium priority**
 
@@ -15,15 +15,15 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 ![shared](http://i.imgur.com/cq6n4Wz.png) **- Shared task**
 
 ##Upcoming Meetings
-1. Saturday, November 7<sup>th</sup> - _Coding Session_ ![high](https://i.imgur.com/1Zhz7ie.png)
+1. Saturday, November 7<sup>th</sup> - _Coding Session_ ![high](http://i.imgur.com/KmBkNMi.png)
 <ul><li>Time and location TBD</li></ul>
 
 ##Group (All)
 1. ~~Implement Physics~~
 2. **Add documentation** 
-![high](https://i.imgur.com/1Zhz7ie.png) 
+![high](http://i.imgur.com/KmBkNMi.png)
 ![shared](http://i.imgur.com/cq6n4Wz.png) (All)
-3. Redesign Start.java, migrate code to other classes ![high](https://i.imgur.com/1Zhz7ie.png)
+3. Redesign Start.java, migrate code to other classes ![high](http://i.imgur.com/KmBkNMi.png)
 4. Design game logic ![medium](https://i.imgur.com/mQ6AFCs.png)
 5. Tune physics variables ![low](https://i.imgur.com/e01dFPO.png)
 6. Implement simple networking capabilities ![fluff](https://i.imgur.com/4njEX2Q.png)
@@ -35,7 +35,7 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 ![medium](https://i.imgur.com/mQ6AFCs.png)
 <ul><li>Players, entities, projectiles, backgrounds, etc</li></ul>
 2. **Rework sensors, hitbox tuning** 
-![high](https://i.imgur.com/1Zhz7ie.png)
+![high](http://i.imgur.com/KmBkNMi.png)
 
 3. Extend MyContactListener.java to handle game mechanics 
 ![medium](https://i.imgur.com/mQ6AFCs.png) 
@@ -43,7 +43,7 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 
 ## Dylan
 1. **Implement Menu.java** 
-![high](https://i.imgur.com/1Zhz7ie.png)
+![high](http://i.imgur.com/KmBkNMi.png)
 <ul><li>Extend InputHandler.java and InputProcessor.java to accept mouse input</ul></li>
 2. Investigate storing state data to files 
 ![low](https://i.imgur.com/e01dFPO.png)
@@ -60,7 +60,7 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 
 ## Stephen
 1. **Implement "threading"** 
-![high](https://i.imgur.com/1Zhz7ie.png)
+![high](http://i.imgur.com/KmBkNMi.png)
 
 2. Rework collision system 
 ![medium](https://i.imgur.com/mQ6AFCs.png)
