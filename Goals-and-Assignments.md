@@ -40,7 +40,7 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 
 3. Extend MyContactListener.java to handle game mechanics 
 ![medium](https://i.imgur.com/mQ6AFCs.png) 
-![shared](http://i.imgur.com/cq6n4Wz.png) ([Stephen](https://github.com/Lorenzsj/manic/wiki/_new#stephen))
+![shared](http://i.imgur.com/cq6n4Wz.png) ([Stephen](https://github.com/Lorenzsj/manic/wiki/Goals-and-Assignments#stephen))
 
 ## Dylan
 1. **Implement Menu.java** 
@@ -65,7 +65,7 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 
 2. Rework collision system 
 ![medium](https://i.imgur.com/mQ6AFCs.png)
-![shared](http://i.imgur.com/cq6n4Wz.png) ([Gabe](https://github.com/Lorenzsj/manic/wiki/_new#gabe))
+![shared](http://i.imgur.com/cq6n4Wz.png) ([Gabe](https://github.com/Lorenzsj/manic/wiki/Goals-and-Assignments#gabe))
 
 3. Move classes into separate packages 
 ![low](https://i.imgur.com/e01dFPO.png)
