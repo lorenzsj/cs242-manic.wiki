@@ -29,7 +29,6 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 6. Implement simple networking capabilities ![fluff](https://i.imgur.com/4njEX2Q.png)
 7. Assess new design pattern, remove unused classes ![medium](https://i.imgur.com/mQ6AFCs.png)
 8. ~~Clean up GitHub repository~~
-<ul><li>Remove binaries, project files, etc</li></ul>
 
 ## Gabe
 1. Implement Animated Sprites
