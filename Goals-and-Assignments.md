@@ -31,7 +31,7 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 8. ~~Clean up GitHub repository~~
 
 ## Gabe
-1. Implement Animated Sprites
+1. ~~Implement Animated Sprites~~
 ![medium](https://i.imgur.com/mQ6AFCs.png)
 <ul><li>Players, entities, projectiles, backgrounds, etc</li></ul>
 2. **Rework sensors, hitbox tuning** 
@@ -66,5 +66,5 @@ This is a todo list for all the goals we hope to accomplish before the end of th
 ![medium](https://i.imgur.com/mQ6AFCs.png)
 ![shared](http://i.imgur.com/cq6n4Wz.png) ([Gabe](https://github.com/Lorenzsj/manic/wiki/Goals-and-Assignments#gabe))
 
-3. Move classes into separate packages 
+3. ~~Move classes into separate packages (Thank you Gabe)~~ 
 ![low](https://i.imgur.com/e01dFPO.png)
